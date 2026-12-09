@@ -23,8 +23,8 @@
 - {'pattern': '-', 'repl': ' '}
 
 # In greek question mark is ";" 
-# Got these from part of fleurs set: άέήίωϊόύώ
-- {"pattern": "[^ €₽₴$£%!%$',.;0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρστυφχψωΆΈΉΌάέήίωϊόύώ]", "repl": ""}
+# Include full monotonic Greek alphabet (with final sigma ς, uppercase accented ΊΎΏ, and diaeresis ΪΫϋΐΰ)
+- {"pattern": "[^ €₽₴$£%!%$',.;0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩαβγδεζηθικλμνξοπρςστυφχψωΆΈΉΊΌΎΏΪΫάέήίόύώϊϋΐΰ]", "repl": ""}
 
 # keep capital letters, lowercase letters, and spaces, ?, !, ., ,, and ' only
 - {"pattern": '\s+\.', "repl": "."}
